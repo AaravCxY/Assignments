@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{background-color: pink;
+        width: 600px;
+    height: 500px;
+display: grid;
+grid-template-columns: 200px 200px 200px;
+
+}
+        .box{background-color: red;
+            margin: 5px;
+        }
+        #box1{grid-column: 1/4;
+        grid-row: 1/2;
+        background-color: purple;}
+        #box2{grid-row: 2/4;
+        grid-column: 1/2
+    }
+
+        #box4{grid-row:2/4;
+        grid-column: 3/4;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"  id="box1"></div>
+        <div class="box" id="box2" style="background-color: green;"></div>
+        <div class="box" style="background-color: blue;"></div>
+        <div class="box" style="background-color: blue;"></div>
+        <div class="box" id="box4" style="background-color: black;"></div>
+    </div>
+</body>
+</html>
